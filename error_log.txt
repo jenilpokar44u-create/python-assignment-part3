@@ -1,0 +1,2 @@
+[2026-04-05 17:14:53] ERROR in force_error_test: ConnectionError — No connection could be made to fake URL
+[2026-04-05 17:14:54] ERROR in lookup_product: HTTPError — 404 Not Found for product ID 999
